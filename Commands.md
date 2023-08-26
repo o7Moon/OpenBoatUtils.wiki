@@ -3,24 +3,25 @@ These commands will only work on servers that have openboatutils installed, howe
 ## /reset
 resets your boat movement settings to vanilla.
 
-## /defaultslipperiness <number>
+## /defaultslipperiness (number)
 sets the slipperiness value of blocks that aren't normally slippery (pretty much anything except ice and slime).
 
-## /blockslipperiness <number> <blocks>
-sets the slipperiness value of a specific block or a set of blocks. <blocks> is a list of block ID's that you want to apply the slipperiness too, separated by commas (but no spaces!)
+## /blockslipperiness (number) (blocks)
+sets the slipperiness value of a specific block or a set of blocks. (blocks) is a list of block ID's that you want to apply the slipperiness too, separated by commas (but no spaces!)
+
 example: `/blockslipperiness 0.98 minecraft:grass_block,minecraft:coarse_dirt`
 
-## /aircontrol <true/false>
+## /aircontrol (true/false)
 sets if you have "air control". air control makes your boat move in the air as it would on the ground, and it's slipperiness is based off of t he slipperiness of `minecraft:air` (or the default slipperiness if you haven't set a value for air).
 
-## /waterelevation <true/false>
+## /waterelevation (true/false)
 sets if your boat has "water elevation". this is the feature from old boatutils that moves you upwards in water streams until you reach the top.
 
-## /falldamage <true/false>
+## /falldamage (true/false)
 sets if you boat takes fall damage. if this is true (which it is in vanilla and by default) then your boat will break whenever it drops more than a few blocks, and it'll ruin your wr pace.
 
-## /jumpforce <number>
+## /jumpforce (number)
 sets the force that the boat jumps with when you press the jump key. this is 0 by default (because there is no boat jumping in vanilla) and I wouldn't really recommend setting it to 1, as you'll go flying into the atmosphere. Ive found that 0.36 gets you a jump just over a block high.
 
-## /boatmode <mode>
-Sets your mode.
+## /boatmode (mode)
+Sets your mode. Read about modes [here](https://github.com/o7Moon/OpenBoatUtils/wiki/Modes).
