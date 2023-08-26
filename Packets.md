@@ -29,7 +29,7 @@ Packet ID|Default Slipperiness|
 Sets the slipperiness value that is used the specified block(s).
 ***
 Payload:
-Packet ID|Default Slipperiness|Blocks|
+Packet ID|Slipperiness|Blocks|
 -|-|-|
 3 (`short`)|`float`|`String`, comma seperated list of block ID's|
 
