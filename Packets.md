@@ -43,7 +43,7 @@ Packet ID|Fall Damage|
 
 
 ## Set Boat Water Elevation
-If true, the boat will move upward in water streams until it reaches the top. This is implemented in the same was as the old boatutils for parity reasons.
+If true, the boat will move upward in water streams until it reaches the top. This is implemented in the same way as the old boatutils for parity reasons.
 ***
 Payload:
 Packet ID|Water Elevation|
