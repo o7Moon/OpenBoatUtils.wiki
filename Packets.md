@@ -69,6 +69,7 @@ Packet ID|Jump Force|
 
 ## Set Mode
 Modes are like setting presets. upon receiving this packet the client will set it's settings to those of the mode.
+
 There is a list of modes and more information [here](https://github.com/o7Moon/OpenBoatUtils/wiki/Modes).
 ***
 Payload:
