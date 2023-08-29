@@ -1,0 +1,8 @@
+The client will send the server a packet letting it know which version of OpenBoatUtils it's running. This is a table of the version IDs of each version. 
+
+Versions < 0.1.2 do not send a version packet.
+
+Version ID|Version|
+-|-|
+...|...|
+0|0.1.2|
