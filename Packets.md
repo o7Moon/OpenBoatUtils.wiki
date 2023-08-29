@@ -7,7 +7,7 @@ Sends the server the version of OpenBoatUtils we are currently running. This is 
 **Payload:**
 Packet ID|Version|
 -|-|
-0 (`short`)|`String`|
+0 (`short`)|`int`|
 ***
 # Clientbound
 ## Reset
