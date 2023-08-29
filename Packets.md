@@ -1,5 +1,14 @@
 Currently, all packets are sent on the `openboatutils:settings` channel.
 
+# Serverbound
+## Version
+Sends the server the version of OpenBoatUtils we are currently running. This is sent once, on join.
+
+**Payload:**
+Packet ID|Version|
+-|-|
+0 (`short`)|`String`|
+***
 # Clientbound
 ## Reset
 Resets the movement values back to vanilla.
@@ -76,12 +85,3 @@ There is a list of modes and more information [here](https://github.com/o7Moon/O
 Packet ID|Mode ID|
 -|-|
 8 (`short`)|`short`|
-
-# Serverbound
-## Version
-Sends the server the version of OpenBoatUtils we are currently running. This is sent once, on join.
-
-**Payload:**
-Packet ID|Version|
--|-|
-0 (`short`)|`String`|
