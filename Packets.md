@@ -89,6 +89,7 @@ Packet ID|Mode ID|
 ## Set Gravity
 Sets the magnitude of the gravity force. the vanilla value is `-0.03999999910593033` (blame mojang).
 
+**Payload:**
 Packet ID|Gravity|
 -|-|
 9 (`short`)|`double`|
