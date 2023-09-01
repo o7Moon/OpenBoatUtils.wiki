@@ -4,7 +4,7 @@ These commands will only work on servers that have openboatutils installed, howe
 resets your boat movement settings to vanilla.
 
 ## /defaultslipperiness (number)
-sets the slipperiness value that is used for blocks that don't already have a slipperiness value. this is 0.6 in vanilla.
+sets the slipperiness value that is used for blocks that don't already have a slipperiness value. this is `0.6` in vanilla.
 
 ## /blockslipperiness (number) (blocks)
 sets the slipperiness value of a specific block or a set of blocks. (blocks) is a list of block IDs that you want to apply the slipperiness too, separated by commas (but no spaces!)
@@ -25,3 +25,15 @@ sets the force that the boat jumps with when you press the jump key. this is 0 b
 
 ## /boatmode (mode)
 Sets your mode. Read about modes [here](https://github.com/o7Moon/OpenBoatUtils/wiki/Modes).
+
+## /setyawaccel (accel)
+Sets the boat's angular acceleration. The vanilla value is `1.0`.
+
+## /setforwardaccel (accel)
+Sets the boat's acceleration when pressing the forward key. The vanilla value is `0.04`.
+
+## /setbackwardaccel (accel)
+Sets the boat's acceleration when pressing the forward key. The vanilla value is `0.04`.
+
+## /setturnforwardaccel (accel)
+The boat gets forwards acceleration when you turn and aren't pressing forwards or backwards. The vanilla value is `0.005`.
