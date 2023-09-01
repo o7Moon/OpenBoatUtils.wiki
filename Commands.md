@@ -26,6 +26,9 @@ sets the force that the boat jumps with when you press the jump key. this is 0 b
 ## /boatmode (mode)
 Sets your mode. Read about modes [here](https://github.com/o7Moon/OpenBoatUtils/wiki/Modes).
 
+## /boatgravity (gravity)
+Sets the magnitude of the gravity force. the vanilla value is `-0.03999999910593033` (blame mojang).
+
 ## /setyawaccel (accel)
 Sets the boat's angular acceleration. The vanilla value is `1.0`.
 
