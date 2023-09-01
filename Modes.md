@@ -37,3 +37,13 @@ air control: true
 jump force: 0.36
 step size: 0.5
 ```
+
+## BA_BLUE
+```
+id: 4
+fall damage: false
+air control: true
+minecraft:air slipperiness: 0.989
+step size: 1.25
+water elevation: true
+```
