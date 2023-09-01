@@ -41,5 +41,5 @@ Sets the boat's acceleration when pressing the backward key. The vanilla value i
 ## /setturnforwardaccel (accel)
 The boat gets forwards acceleration when you turn and aren't pressing forwards or backwards. The vanilla value is `0.005`.
 
-## /allowaccelstacking (enabled)
-If enabled, the turn forward acceleration is allowed to apply on top of forwards/backwards acceleration.
+## /allowaccelstacking (true/false)
+If true, the turn forward acceleration is allowed to apply on top of forwards/backwards acceleration.
