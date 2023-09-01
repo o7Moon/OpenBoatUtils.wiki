@@ -85,3 +85,42 @@ There is a list of modes and more information [here](https://github.com/o7Moon/O
 Packet ID|Mode ID|
 -|-|
 8 (`short`)|`short`|
+***
+## Set Gravity
+Sets the magnitude of the gravity force. the vanilla value is `-0.03999999910593033` (blame mojang).
+
+Packet ID|Gravity|
+-|-|
+9 (`short`)|`double`|
+***
+## Set Yaw Acceleration
+Sets the boat's angular acceleration. The vanilla value is `1.0f`.
+
+**Payload:**
+Packet ID|Acceleration|
+-|-|
+10 (`short`)|`float`|
+***
+## Set Forward Acceleration
+Sets the boat's acceleration when pressing the forward key. The vanilla value is `0.04f`.
+
+**Payload:**
+Packet ID|Acceleration|
+-|-|
+11 (`short`)|`float`|
+***
+## Set Backward Acceleration
+Sets the boat's acceleration when pressing the backward key. The vanilla value is `0.005f`.
+
+**Payload:**
+Packet ID|Acceleration|
+-|-|
+12 (`short`)|`float`|
+***
+## Set Turning Forward Acceleration
+The boat gets forwards acceleration when you turn and aren't pressing forwards or backwards. The vanilla value is `0.005f`.
+
+**Payload:**
+Packet ID|Acceleration|
+-|-|
+13 (`short`)|`float`|
