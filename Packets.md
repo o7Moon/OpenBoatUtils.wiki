@@ -125,3 +125,11 @@ The boat gets forwards acceleration when you turn and aren't pressing forwards o
 Packet ID|Acceleration|
 -|-|
 13 (`short`)|`float`|
+***
+## Allow Acceleration Stacking
+Allows Turning Forward Acceleration to apply at the same time as forward/backward acceleration.
+
+**Payload:**
+Packet ID|Enabled|
+-|-|
+14 (`short`)|`boolean`|
