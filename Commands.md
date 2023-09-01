@@ -36,7 +36,7 @@ Sets the boat's angular acceleration. The vanilla value is `1.0`.
 Sets the boat's acceleration when pressing the forward key. The vanilla value is `0.04`.
 
 ## /setbackwardaccel (accel)
-Sets the boat's acceleration when pressing the forward key. The vanilla value is `0.04`.
+Sets the boat's acceleration when pressing the backward key. The vanilla value is `0.005`.
 
 ## /setturnforwardaccel (accel)
 The boat gets forwards acceleration when you turn and aren't pressing forwards or backwards. The vanilla value is `0.005`.
