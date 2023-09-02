@@ -133,3 +133,11 @@ Allows Turning Forward Acceleration to apply at the same time as forward/backwar
 Packet ID|Enabled|
 -|-|
 14 (`short`)|`boolean`|
+***
+## Resend Version
+The client will send the version packet again when receiving this.
+
+**Payload:**
+Packet ID|
+-|
+15 (`short`)|
