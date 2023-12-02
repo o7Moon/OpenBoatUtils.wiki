@@ -76,6 +76,7 @@ water elevation: true
 
 # broken slime
 due to a typo, slime blocks had default slipperiness (rather than 0.8) until 0.3.1
+
 the modes that existed before 0.3.1 have been given this "broken slime" and deprecated so that existing uses of these mode ID's aren't changed. the modes above should be used in place of these, they only exist for compatibility.
 
 ## BROKEN_SLIME_RALLY
