@@ -169,3 +169,97 @@ The client will send the version packet again when receiving this.
 Packet ID|
 -|
 15 (`short`)|
+***
+## Set Underwater Control
+If true, makes the boat's underwater physics act like grounded physics (similar to air control), using the slipperiness of `minecraft:water`
+
+**Payload:**
+Packet ID|Enabled|
+-|-|
+16 (`short`)|`boolean`|
+***
+## Set Surface Water Control
+If true, makes the boat's surface water physics act like grounded physics (similar to the above packet), using the slipperiness of `minecraft:water`
+
+**Payload:**
+Packet ID|Enabled|
+-|-|
+17 (`short`)|`boolean`|
+***
+## Set Exclusive Mode
+Sets a mode after first resetting all settings to vanilla values.
+
+There is a list of modes and more information [here](https://github.com/o7Moon/OpenBoatUtils/wiki/Modes).
+
+**Payload:**
+Packet ID|Mode ID|
+-|-|
+18 (`short`)|`short`|
+***
+## Set Coyote Time
+Sets the number of ticks after leaving the ground where the boat can still jump.
+
+**Payload:**
+Packet ID|Time|
+-|-|
+19 (`short`)|`int`|
+***
+## Set Water Jumping
+If true, and a jump force has been set, allows the boat to jump when on the surface of water.
+
+**Payload:**
+Packet ID|Enabled|
+-|-|
+20 (`short`)|`boolean`|
+***
+## Set Swim Force
+If nonzero, pressing space while underwater will apply this vertical force to the boat.
+
+**Payload:**
+Packet ID|force|
+-|-|
+21 (`short`)|`float`|
+***
+## Clear Blocks Slipperiness
+removes the specific slipperiness for the specified blocks, giving them to whatever the default slipperiness is.
+
+**Payload:**
+Packet ID|blocks|
+-|-|
+22 (`short`)|`string`, comma separated block IDs|
+## Clear All Slipperiness
+removes the specific slipperiness for all blocks, making everything have the default slipperiness (makes ice and similar blocks with specific slipperiness have the same slipperiness as everything else).
+
+**Payload:**
+Packet ID|
+-|
+23 (`short`)|
+***
+## Apply Mode Series
+applies a list of modes in order with one packet.
+
+**Payload:**
+Packet ID|amount|modes|
+-|-|-|
+24 (`short`)|`short`|`short[amount]`|
+***
+## Apply Exclusive Mode Series
+applies a list of modes in order with one packet, resetting first.
+
+**Payload:**
+Packet ID|amount|modes|
+-|-|-|
+25 (`short`)|`short`|`short[amount]`|
+***
+## Set Per-Block Setting
+Sets a setting that is applied based on the blocks the bloat is standing above, similar to how slipperiness works. When the boat is not on the ground, the value for `minecraft:air` is used, and the default values for every block are the ones set by previous packets for these settings (if you set a jump force, and then set a per-block jump force for a set of blocks, the difference will only be noticeable when standing on those blocks).
+
+**Payload:**
+Packet ID|setting|value|blocks|
+-|-|-|-|
+26 (`short`)|`short` (values below)|`float`|`string`, comma separated block ids to apply this value to|
+
+**Values for `setting`:**
+`jumpForce`|`forwardsAccel`|`backwardsAccel`|`yawAccel`|`turnForwardsAccel`|
+-|-|-|-|-|
+0|1|2|3|4|
