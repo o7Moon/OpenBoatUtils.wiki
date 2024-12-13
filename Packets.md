@@ -263,3 +263,16 @@ Packet ID|setting|value|blocks|
 `jumpForce`|`forwardsAccel`|`backwardsAccel`|`yawAccel`|`turnForwardsAccel`|
 -|-|-|-|-|
 0|1|2|3|4|
+***
+## Set Collision Mode
+Sets how the boat collides with other entities.
+
+**Payload:**
+Packet ID|ID|
+-|-|
+27 (`short`)|`short` (values below)|
+
+**Values for `ID`:**
+vanilla|no collision with boats and players|no collision with any entities|
+-|-|-|
+0|1|2|
