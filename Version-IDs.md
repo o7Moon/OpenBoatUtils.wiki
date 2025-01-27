@@ -5,6 +5,7 @@ Versions < 0.1.2 do not send a version packet.
 Version ID|Version|
 -|-|
 ...|...|
+11|0.4.4|
 10|0.4.3|
 9|0.4.2|
 8|0.4.2 (build with broken aircontrol, reject this version if possible)|
