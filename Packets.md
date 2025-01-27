@@ -276,3 +276,11 @@ Packet ID|ID|
 vanilla|no collision with boats and players|no collision with any entities|
 -|-|-|
 0|1|2|
+***
+## Set Air Stepping
+Sets if the boat is allowed to step when it hits the side of a block in the air.
+
+**Payload:**
+Packet ID|enabled|
+-|-|
+28 (`short`)|`boolean` (default false)|
