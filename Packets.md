@@ -284,3 +284,13 @@ Sets if the boat is allowed to step when it hits the side of a block in the air.
 Packet ID|enabled|
 -|-|
 28 (`short`)|`boolean` (default false)|
+***
+## Set Ten Step Interpolation
+Sets if the boat interpolation is changed from 3 steps to 10. this is a non-context setting, the api for these is still being defined so it is not very ergonomic to use currently (they cant be reset, you have to manually set the value if you want the default one). 
+
+This affects *all* boats.
+
+**Payload:**
+Packet ID|enabled|
+-|-|
+29 (`short`)|`boolean` (default false)|
