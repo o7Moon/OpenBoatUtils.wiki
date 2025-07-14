@@ -5,6 +5,7 @@ Versions < 0.1.2 do not send a version packet.
 Version ID|Version|
 -|-|
 ...|...|
+13|0.4.5|
 11|0.4.4|
 10|0.4.3|
 9|0.4.2|
