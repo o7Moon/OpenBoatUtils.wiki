@@ -273,9 +273,9 @@ Packet ID|ID|
 27 (`short`)|`short` (values below)|
 
 **Values for `ID`:**
-vanilla|no collision with boats and players|no collision with any entities|
--|-|-|
-0|1|2|
+vanilla|no collision with boats and players|no collision with any entities|[filtered collision](#add-to-collision-filter)|no collision with boats and players plus filtered collision|
+-|-|-|-|-|
+0|1|2|3|4|
 ***
 ## Set Air Stepping
 Sets if the boat is allowed to step when it hits the side of a block in the air.
@@ -294,3 +294,39 @@ This affects *all* boats.
 Packet ID|enabled|
 -|-|
 29 (`short`)|`boolean` (default false)|
+***
+## Set Air Stepping
+Sets if the boat is allowed to step when it hits the side of a block in the air.
+
+**Payload:**
+Packet ID|enabled|
+-|-|
+28 (`short`)|`boolean` (default false)|
+***
+## Set Collision Resolution
+Sets the amount of times the boat's movement step is divided, to try to avoid incorrect corner collisions at higher speeds.
+
+This is capped to 50 but a value of like 5 is usually more than enough.
+
+**Payload:**
+Packet ID|resolution|
+-|-|
+30 (`short`)|`byte` (1-50)|
+***
+## Add To Collision Filter
+Adds a certain type of entity to the collision filter to be filtered out when using specific [collision modes](#set-collision-mode).
+
+Entity names are namespaced like `minecraft:player`.
+
+**Payload:**
+Packet ID|entities|
+-|-|
+31 (`short`)|`string` (comma separated list to add to the filter)|
+***
+## Clear Collision Filter
+Removes all entity types currently filtered out when using specific [collision modes](#set-collision-mode).
+
+**Payload:**
+Packet ID|
+-|
+32 (`short`)|
