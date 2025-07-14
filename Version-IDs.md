@@ -5,7 +5,10 @@ Versions < 0.1.2 do not send a version packet.
 Version ID|Version|
 -|-|
 ...|...|
-13|0.4.5|
+15|0.4.7|
+14|0.4.6|
+13|0.4.5 has the fix for the previous, only exists on 1.21.3|
+12|broken 0.4.4_1.21.3 build, reject this version if possible|
 11|0.4.4|
 10|0.4.3|
 9|0.4.2|
