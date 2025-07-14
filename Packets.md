@@ -314,7 +314,7 @@ Packet ID|resolution|
 30 (`short`)|`byte` (1-50)|
 ***
 ## Add To Collision Filter
-Adds a certain type of entity to the collision filter to be filtered out when using specific [collision modes](#set-collision-mode).
+Adds a certain type of entity to the collision filter to be filtered out when using filtered [collision modes](#set-collision-mode).
 
 Entity names are namespaced like `minecraft:player`.
 
@@ -324,7 +324,7 @@ Packet ID|entities|
 31 (`short`)|`string` (comma separated list to add to the filter)|
 ***
 ## Clear Collision Filter
-Removes all entity types currently filtered out when using specific [collision modes](#set-collision-mode).
+Removes all entity types currently filtered out when using filtered [collision modes](#set-collision-mode).
 
 **Payload:**
 Packet ID|
