@@ -5,6 +5,7 @@ Versions < 0.1.2 do not send a version packet.
 Version ID|Version|
 -|-|
 ...|...|
+16|0.4.8 1.21.3 patch which fixes an interpolation bug in the previous|
 15|0.4.7|
 14|0.4.6|
 13|0.4.5 has the fix for the previous, only exists on 1.21.3|
